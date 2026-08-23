@@ -370,13 +370,19 @@ h2 {
 }
 
 .tech-cloud {
-  max-width: 900px;
+  max-width: 1040px;
+  align-items: center;
+  gap: 10px;
 }
 
 .tech-chip {
   border-color: rgba(15, 127, 101, 0.24);
   background: #eef7f3;
   color: #195f50;
+  line-height: 1.15;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding: 8px 12px;
 }
 
 .contact-section {
@@ -432,4 +438,5 @@ h2 {
     flex-direction: column;
   }
 }
+
 

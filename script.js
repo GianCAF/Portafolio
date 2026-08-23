@@ -6,7 +6,22 @@ const projects = [
     category: "Management",
     summary:
       "A system designed to manage information, processes, and resources from a centralized interface for easy tracking and control.",
-    technologies: ["React, TypeScript, Vite, Tailwind CSS, React Router, Supabase, PostgreSQL, Supabase Auth, Row Level Security (RLS), Cloudflare, Playwright, ESLint, Git y GitHub."],
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "React Router",
+      "Supabase",
+      "PostgreSQL",
+      "Supabase Auth",
+      "Row Level Security (RLS)",
+      "Cloudflare",
+      "Playwright",
+      "ESLint",
+      "Git",
+      "GitHub",
+    ],
     accent: "#355f9f",
     initials: "SC",
     status: "Confidential",
@@ -86,9 +101,7 @@ const extraTechnologies = [
   "C",
   "C++",
   "HTML",
-  "HTML5",
   "CSS",
-  "CSS3",
   "JavaScript",
   "Java",
   "TypeScript",
@@ -139,9 +152,45 @@ const extraTechnologies = [
   "Hetzner",
 ];
 
+const technologyAliases = new Map([
+  ["css3", "CSS"],
+  ["html5", "HTML"],
+  ["js", "JavaScript"],
+  ["javascript", "JavaScript"],
+  ["node red", "Node-RED"],
+  ["node-red", "Node-RED"],
+  ["opencv", "OpenCV"],
+  ["postgresql", "PostgreSQL"],
+  ["tailwind css", "Tailwind CSS"],
+  ["typescript", "TypeScript"],
+  ["row level security", "Row Level Security (RLS)"],
+  ["row level security (rls)", "Row Level Security (RLS)"],
+]);
+
 const freelanceProjectGrid = document.querySelector("#freelanceProjectGrid");
 const jobProjectGrid = document.querySelector("#jobProjectGrid");
 const techCloud = document.querySelector("#techCloud");
+
+function normalizeTechnologyName(tech) {
+  const cleaned = tech.replace(/\.$/, "").trim();
+  const key = cleaned.toLowerCase();
+  return technologyAliases.get(key) || cleaned;
+}
+
+function expandTechnologyEntries(technologies) {
+  return technologies
+    .flatMap((tech) => String(tech).split(/,|\sy\s/gi))
+    .map(normalizeTechnologyName)
+    .filter(Boolean);
+}
+
+function uniqueTechnologies(technologies) {
+  const unique = new Map();
+  expandTechnologyEntries(technologies).forEach((tech) => {
+    unique.set(tech.toLowerCase(), tech);
+  });
+  return [...unique.values()];
+}
 
 function renderProjectCards(projectList) {
   return projectList
@@ -150,6 +199,7 @@ function renderProjectCards(projectList) {
       const action = isReady
         ? `<a class="button project-link ready" href="${project.url}" target="_blank" rel="noreferrer">Open project</a>`
         : `<button class="button project-link" type="button" disabled>${project.status}</button>`;
+      const technologies = uniqueTechnologies(project.technologies);
 
       return `
         <article class="project-card">
@@ -164,7 +214,7 @@ function renderProjectCards(projectList) {
             <li><strong>Area</strong><span>${project.category}</span></li>
           </ul>
           <div class="tag-list" aria-label="${project.name} technologies">
-            ${project.technologies.map((tech) => `<span class="tag">${tech}</span>`).join("")}
+            ${technologies.map((tech) => `<span class="tag">${tech}</span>`).join("")}
           </div>
           <div class="card-actions">${action}</div>
         </article>
@@ -183,12 +233,13 @@ function renderProjects() {
 }
 
 function renderTechCloud() {
-  const techs = [
-    ...new Set([...projects.flatMap((project) => project.technologies), ...extraTechnologies]),
-  ].sort((a, b) => a.localeCompare(b, "en"));
+  const techs = uniqueTechnologies([
+    ...projects.flatMap((project) => project.technologies),
+    ...extraTechnologies,
+  ]).sort((a, b) => a.localeCompare(b, "en"));
+
   techCloud.innerHTML = techs.map((tech) => `<span class="tech-chip">${tech}</span>`).join("");
 }
 
 renderProjects();
 renderTechCloud();
-
