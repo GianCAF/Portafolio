@@ -6,7 +6,7 @@ const projects = [
     category: "Management",
     summary:
       "A system designed to manage information, processes, and resources from a centralized interface for easy tracking and control.",
-    technologies: ["Web app", "JavaScript", "Management", "Dashboard", "Frontend", "Backend"],
+    technologies: ["React, TypeScript, Vite, Tailwind CSS, React Router, Supabase, PostgreSQL, Supabase Auth, Row Level Security (RLS), Cloudflare, Playwright, ESLint, Git y GitHub."],
     accent: "#355f9f",
     initials: "SC",
     status: "Confidential",
@@ -32,7 +32,7 @@ const projects = [
     category: "Game + Vision",
     summary:
       "An experimental version of Snake focused on point detection, game logic, and interaction to practice computer vision processing and control.",
-    technologies: ["Python", "OpenCV", "Game", "Detection", "Computer Vision"],
+    technologies: ["Python", "OpenCV", "Points Detection", "Computer Vision"],
     accent: "#b64d7a",
     initials: "SD",
     status: "For local execution",
@@ -45,7 +45,7 @@ const projects = [
     category: "Game",
     summary:
       "A multiplayer adaptation of Snake featuring competitive mechanics, player controls, and board logic for shared matches.",
-    technologies: ["JavaScript", "Game Logic", "Multiplayer", "Canvas", "Frontend"],
+    technologies: ["JavaScript", "Game Logic", "Multiplayer", "Canvas"],
     accent: "#27745f",
     initials: "SM",
     status: "For local execution",
@@ -58,7 +58,7 @@ const projects = [
     category: "Social platform + Content",
     summary:
       "A microblogging platform that connects writers with readers, enabling users to publish posts, discover authors, browse tags, search content, and share bloguis across social channels.",
-    technologies: ["Vue", "JavaScript", "HTML", "CSS", "API", "Frontend"],
+    technologies: ["PHP", "JavaScript", "HTML5", "CSS3", "MySQL", "jQuery", "Bootstrap", "Slim Framework", "REST API", "JSON", "AJAX", "CKEditor", "SweetAlert2"],
     accent: "#d85c4a",
     initials: "BG",
     status: "Published",
@@ -71,7 +71,7 @@ const projects = [
     category: "Education + Wellness",
     summary:
       "Website for Food For Life Institute, a Mexican study center focused on integrative nutrition, online courses, community, wellness education, and CONOCER-backed certification paths.",
-    technologies: ["React", "Vite", "Vercel", "JavaScript", "HTML", "CSS"],
+    technologies: ["PHP", "JavaScript", "HTML5", "CSS3", "MySQL", "jQuery", "Bootstrap", "Slim Framework", "REST API", "JSON", "AJAX", "Mailjet", "Stripe", "PayPal", "Mercado Pago", "DataTables", "SweetAlert2"],
     accent: "#1f7a8c",
     initials: "FF",
     status: "Published",
@@ -86,9 +86,13 @@ const extraTechnologies = [
   "C",
   "C++",
   "HTML",
+  "HTML5",
   "CSS",
+  "CSS3",
   "JavaScript",
   "Java",
+  "TypeScript",
+  "PHP",
   "FastAPI",
   "Uvicorn",
   "Vercel",
@@ -98,12 +102,33 @@ const extraTechnologies = [
   "Firebase",
   "Firestore",
   "Supabase",
+  "PostgreSQL",
+  "Supabase Auth",
+  "Row Level Security (RLS)",
   "MySQL",
+  "SQL Server",
+  "REST API",
+  "JSON",
+  "AJAX",
+  "jQuery",
+  "Bootstrap",
+  "Slim Framework",
+  "CKEditor",
+  "SweetAlert2",
+  "DataTables",
+  "Mailjet",
+  "Stripe",
+  "PayPal",
+  "Mercado Pago",
+  "React Router",
+  "Tailwind CSS",
+  "Cloudflare",
+  "Playwright",
+  "ESLint",
   "ESP32",
   "ESP32-C6",
   "ESP LilyGO",
   "MQTT",
-  "JSON",
   "Node-RED",
   "n8n",
   "Sensors",
@@ -112,7 +137,6 @@ const extraTechnologies = [
   "NumPy",
   "Chart.js",
   "Hetzner",
-  "SQL Server",
 ];
 
 const freelanceProjectGrid = document.querySelector("#freelanceProjectGrid");
@@ -167,3 +191,4 @@ function renderTechCloud() {
 
 renderProjects();
 renderTechCloud();
+
