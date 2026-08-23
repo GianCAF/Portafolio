@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Project Portfolio</title>
+  <title>Gian Carlo Arellano Flores | Portfolio</title>
   <meta name="description"
-    content="Project page featuring summaries, timelines, technologies, and development status." />
+    content="Project page featuring summaries, timelines, technologies, CV downloads, and development status." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -15,18 +15,20 @@
 
 <body>
   <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="Go to home">
+    <a class="brand" href="#home" aria-label="Go to home">
       <span class="brand-mark">G</span>
-      <span>Projects</span>
+      <span>Gian Carlo Arellano Flores</span>
     </a>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="#proyectos">Projects</a>
-      <a href="#tecnologias">Technologies</a>
+      <a href="#projects">Projects</a>
+      <a href="#job">Job</a>
+      <a href="#technologies">Technologies</a>
+      <a href="#cv">CV</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <section class="hero" id="home" aria-labelledby="hero-title">
       <img class="hero-media" src="assets/project-hero.png"
         alt="Tech desk with a laptop, data boards, and an electronic prototype" />
       <div class="hero-overlay"></div>
@@ -38,44 +40,73 @@
           and build functional web experiences with a technical focus.
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="#proyectos">View Projects</a>
-          <a class="button secondary" href="https://github.com/GianCAF" target="_blank" rel="noreferrer">
+          <a class="button primary" href="https://github.com/GianCAF" target="_blank" rel="noreferrer">
             GitHub
+          </a>
+          <a class="button secondary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            LinkedIn
           </a>
         </div>
       </div>
     </section>
 
-    <section class="intro-band" aria-label="Summary">
-      <div class="intro-grid">
-        <article>
-          <span class="metric">8</span>
-          <p>Documented projects</p>
+    <section class="cv-section" id="cv" aria-labelledby="cv-title">
+      <div class="section-heading">
+        <p class="eyebrow">Curriculum Vitae</p>
+        <h2 id="cv-title">CV Downloads</h2>
+        <p>Choose the profile focus that best matches the opportunity.</p>
+      </div>
+      <div class="cv-grid">
+        <article class="cv-card">
+          <h3>Software Development Engineer</h3>
+          <p>Engineering-focused CV for software development, architecture, backend, and systems roles.</p>
+          <a
+            class="button primary"
+            href="assets/CV%20Gian%20Arellano%20Software%20Development%20Engineer%20.pdf"
+            download
+          >
+            Download CV
+          </a>
         </article>
-        <article>
-          <span class="metric">Web</span>
-          <p>Interfaces, PWAs, and dashboards</p>
-        </article>
-        <article>
-          <span class="metric">IoT</span>
-          <p>Sensors, gateways, and connectivity</p>
+        <article class="cv-card">
+          <h3>Full Stack Developer</h3>
+          <p>Full-stack CV for frontend, backend, product web apps, integrations, and cloud deployments.</p>
+          <a
+            class="button primary"
+            href="assets/CV%20Gian%20Arellano%20Full%20Stack.pdf"
+            download
+          >
+            Download CV
+          </a>
         </article>
       </div>
     </section>
 
-    <section class="section" id="proyectos">
+    <section class="section" id="projects">
       <div class="section-heading">
-        <p class="eyebrow">Recent Work</p>
-        <h2>Projects</h2>
+        <p class="eyebrow">Freelance</p>
+        <h2>Freelance Projects</h2>
         <p>
-          Each card includes the objective, timeline, technologies used, and current status.
+          Independent work, client-facing applications, prototypes, and technical demos.
         </p>
       </div>
 
-      <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+      <div class="project-grid" id="freelanceProjectGrid" aria-live="polite"></div>
     </section>
 
-    <section class="tech-section" id="tecnologias">
+    <section class="section" id="job">
+      <div class="section-heading">
+        <p class="eyebrow">Job</p>
+        <h2>Professional Work</h2>
+        <p>
+          Projects built as part of professional work and production website development.
+        </p>
+      </div>
+
+      <div class="project-grid" id="jobProjectGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="tech-section" id="technologies">
       <div class="section-heading">
         <p class="eyebrow">Stack</p>
         <h2>Technologies Used</h2>

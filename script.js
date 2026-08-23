@@ -1,18 +1,7 @@
 const projects = [
   {
-    name: "Sellix",
-    period: "2026",
-    category: "Web Application",
-    summary:
-      "A digital storefront/e-commerce web platform ready for demonstration. The project is ongoing; please contact me for a guided demo.",
-    technologies: ["React", "Vercel", "JavaScript", "Frontend", "UI"],
-    accent: "#0f7f65",
-    initials: "SX",
-    status: "Demo upon request",
-    url: "https://sellix-five.vercel.app/",
-  },
-  {
     name: "SC-Manager",
+    group: "Freelance",
     period: "2026",
     category: "Management",
     summary:
@@ -24,23 +13,12 @@ const projects = [
     url: "",
   },
   {
-    name: "E-COMERCE-AQUASENSE-VFINAL",
-    period: "2026",
-    category: "E-commerce + IoT",
-    summary:
-      "The final version of AquaSense as an e-commerce web experience and product presentation, focused on showcasing the value proposition and facilitating navigation.",
-    technologies: ["React", "Vercel", "E-commerce", "AquaSense", "Responsive Design", "Firebase"],
-    accent: "#c18a17",
-    initials: "AQ",
-    status: "Published",
-    url: "https://e-comerce-aquasense-vfinal.vercel.app/",
-  },
-  {
     name: "SmileFlow",
+    group: "Freelance",
     period: "2026",
     category: "Health + Management",
     summary:
-      "An application designed to organize workflows, tracking, or management within an environment related to dental services.",
+      "An application designed to organize workflows, tracking, and management within an environment related to dental services.",
     technologies: ["Web app", "Frontend", "Backend", "Management", "UX", "JavaScript", "React", "Firebase"],
     accent: "#6d5fb8",
     initials: "SF",
@@ -48,19 +26,8 @@ const projects = [
     url: "",
   },
   {
-    name: "Gestion-Proyectos-ITSOEH",
-    period: "2026",
-    category: "Management + Composting",
-    summary:
-      "A system to support the management of a composting project within an academic context, with a focus on organization, tracking, and operational clarity.",
-    technologies: ["Project Management", "Web app", "Composting", "Dashboard"],
-    accent: "#1f7a8c",
-    initials: "GP",
-    status: "Demo upon request",
-    url: "",
-  },
-  {
-    name: "Snake_Deteccion_Puntos",
+    name: "Snake deteccion de puntos",
+    group: "Freelance",
     period: "2026",
     category: "Game + Vision",
     summary:
@@ -68,11 +35,12 @@ const projects = [
     technologies: ["Python", "OpenCV", "Game", "Detection", "Computer Vision"],
     accent: "#b64d7a",
     initials: "SD",
-    status: "For local executions",
+    status: "For local execution",
     url: "https://github.com/GianCAF/Snake_Deteccion_Puntos",
   },
   {
-    name: "Snake_Multijugador",
+    name: "Snake multijugador",
+    group: "Freelance",
     period: "2026",
     category: "Game",
     summary:
@@ -82,6 +50,32 @@ const projects = [
     initials: "SM",
     status: "For local execution",
     url: "https://github.com/GianCAF/Snake_Multijugador",
+  },
+  {
+    name: "Blogui",
+    group: "Job",
+    period: "2026",
+    category: "Social platform + Content",
+    summary:
+      "A microblogging platform that connects writers with readers, enabling users to publish posts, discover authors, browse tags, search content, and share bloguis across social channels.",
+    technologies: ["Vue", "JavaScript", "HTML", "CSS", "API", "Frontend"],
+    accent: "#d85c4a",
+    initials: "BG",
+    status: "Published",
+    url: "https://blogui.com/inicio",
+  },
+  {
+    name: "Food For Life",
+    group: "Job",
+    period: "2026",
+    category: "Education + Wellness",
+    summary:
+      "Website for Food For Life Institute, a Mexican study center focused on integrative nutrition, online courses, community, wellness education, and CONOCER-backed certification paths.",
+    technologies: ["React", "Vite", "Vercel", "JavaScript", "HTML", "CSS"],
+    accent: "#1f7a8c",
+    initials: "FF",
+    status: "Published",
+    url: "https://foodforlifeinstitute.com/",
   },
 ];
 
@@ -121,11 +115,12 @@ const extraTechnologies = [
   "SQL Server",
 ];
 
-const projectGrid = document.querySelector("#projectGrid");
+const freelanceProjectGrid = document.querySelector("#freelanceProjectGrid");
+const jobProjectGrid = document.querySelector("#jobProjectGrid");
 const techCloud = document.querySelector("#techCloud");
 
-function renderProjects() {
-  projectGrid.innerHTML = projects
+function renderProjectCards(projectList) {
+  return projectList
     .map((project) => {
       const isReady = Boolean(project.url);
       const action = isReady
@@ -152,6 +147,15 @@ function renderProjects() {
       `;
     })
     .join("");
+}
+
+function renderProjects() {
+  freelanceProjectGrid.innerHTML = renderProjectCards(
+    projects.filter((project) => project.group === "Freelance"),
+  );
+  jobProjectGrid.innerHTML = renderProjectCards(
+    projects.filter((project) => project.group === "Job"),
+  );
 }
 
 function renderTechCloud() {

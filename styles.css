@@ -186,36 +186,45 @@ h2 {
   background: rgba(255, 255, 255, 0.12);
 }
 
-.intro-band {
-  border-bottom: 1px solid var(--line);
-  background: #f2efe8;
-}
-
-.intro-grid {
-  display: grid;
+.cv-section {
   max-width: 1180px;
   margin: 0 auto;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1px;
-  border-inline: 1px solid var(--line);
-  background: var(--line);
+  padding: 76px clamp(18px, 4vw, 40px);
+  border-bottom: 1px solid var(--line);
 }
 
-.intro-grid article {
-  min-height: 142px;
+.cv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.cv-card {
+  display: flex;
+  min-height: 230px;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 1px solid var(--line);
+  border-radius: 8px;
   padding: 28px;
-  background: #f8f5ee;
+  background: var(--panel);
 }
 
-.metric {
-  display: block;
-  margin-bottom: 10px;
-  color: var(--blue);
-  font-size: 2rem;
-  font-weight: 900;
+.cv-card h3 {
+  margin: 0 0 12px;
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  line-height: 1.14;
 }
 
-.intro-grid p,
+.cv-card p {
+  margin-bottom: 24px;
+  color: var(--muted);
+  line-height: 1.62;
+}
+
+.cv-card .button {
+  margin-top: auto;
+}
 .section-heading p,
 .contact-section p {
   color: var(--muted);
@@ -383,7 +392,7 @@ h2 {
 
 @media (max-width: 940px) {
   .project-grid,
-  .intro-grid {
+  .cv-grid {
     grid-template-columns: 1fr 1fr;
   }
 
@@ -410,7 +419,7 @@ h2 {
   }
 
   .project-grid,
-  .intro-grid {
+  .cv-grid {
     grid-template-columns: 1fr;
   }
 
@@ -423,3 +432,4 @@ h2 {
     flex-direction: column;
   }
 }
+
