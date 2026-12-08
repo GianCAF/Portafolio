@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Gian Carlo Arellano Flores | Portfolio</title>
+  <title>Portfolio</title>
   <meta name="description"
     content="Project page featuring summaries, timelines, technologies, CV downloads, and development status." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,13 +16,13 @@
 <body>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="Go to home">
-      <span class="brand-mark">G</span>
-      <span>Gian Carlo Arellano Flores</span>
+      <span>Portfolio</span>
     </a>
     <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#job">Job</a>
-      <a href="#technologies">Technologies</a>
+      <a href="#technologies">Core Stack</a>
       <a href="#cv">CV</a>
     </nav>
   </header>
@@ -33,11 +33,10 @@
         alt="Tech desk with a laptop, data boards, and an electronic prototype" />
       <div class="hero-overlay"></div>
       <div class="hero-content">
-        <p class="eyebrow">Personal Portfolio</p>
-        <h1 id="hero-title">Software, Web & IoT Projects</h1>
+        <p class="eyebrow">Software, web &amp; IoT</p>
+        <h1 id="hero-title">Gian Carlo Arellano Flores</h1>
         <p class="hero-copy">
-          A curated selection of projects developed to practice, solve real-world problems,
-          and build functional web experiences with a technical focus.
+          Full Stack Developer &amp; Software Development Engineer
         </p>
         <div class="hero-actions">
           <a class="button primary" href="https://github.com/GianCAF" target="_blank" rel="noreferrer">
@@ -48,13 +47,23 @@
           </a>
         </div>
       </div>
+      <a class="hero-next" href="#about">Explore portfolio <span aria-hidden="true">&#8595;</span></a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><h2>About</h2></div>
+      <p class="about-copy">Software developer with experience across the entire enterprise application lifecycle, from requirements analysis and
+      architecture design to development, API integration, testing, deployment, and maintenance. I am proficient in React,
+      TypeScript, Python, FastAPI, SQL, and cloud technologies, and have experience in vulnerability assessment, database
+      optimization, and technical troubleshooting. I integrate AI agents and machine learning (LLM) systems, such as Codex,
+      ChatGPT, and Gemini, to accelerate development, automate tasks, and optimize deliverables while maintaining code
+      quality. I excel at transforming business needs into functional, scalable, and efficient solutions, working
+      independently and as part of multidisciplinary teams.</p>
     </section>
 
     <section class="cv-section" id="cv" aria-labelledby="cv-title">
       <div class="section-heading">
-        <p class="eyebrow">Curriculum Vitae</p>
         <h2 id="cv-title">CV Downloads</h2>
-        <p>Choose the profile focus that best matches the opportunity.</p>
       </div>
       <div class="cv-grid">
         <article class="cv-card">
@@ -80,15 +89,20 @@
           </a>
         </article>
       </div>
+      <div class="credentials" data-reveal>
+        <h3>Selected Credentials</h3>
+        <ul>
+          <li><strong>Programming with Google Go</strong><span>University of California, Irvine / Coursera</span></li>
+          <li><strong>Microsoft Azure Security Engineer Associate Professional Certificate</strong><span>Microsoft / Coursera</span></li>
+          <li><strong>Application Development using Microservices and Serverless</strong><span>IBM / Coursera</span></li>
+          <li><strong>Introduction to Containers w/ Docker, Kubernetes &amp; OpenShift</strong><span>IBM / Coursera</span></li>
+        </ul>
+      </div>
     </section>
 
     <section class="section" id="projects">
       <div class="section-heading">
-        <p class="eyebrow">Freelance</p>
         <h2>Freelance Projects</h2>
-        <p>
-          Independent work, client-facing applications, prototypes, and technical demos.
-        </p>
       </div>
 
       <div class="project-grid" id="freelanceProjectGrid" aria-live="polite"></div>
@@ -96,11 +110,7 @@
 
     <section class="section" id="job">
       <div class="section-heading">
-        <p class="eyebrow">Job</p>
         <h2>Professional Work</h2>
-        <p>
-          Projects built as part of professional work and production website development.
-        </p>
       </div>
 
       <div class="project-grid" id="jobProjectGrid" aria-live="polite"></div>
@@ -108,8 +118,7 @@
 
     <section class="tech-section" id="technologies">
       <div class="section-heading">
-        <p class="eyebrow">Stack</p>
-        <h2>Technologies Used</h2>
+        <h2>Core Stack</h2>
       </div>
       <div class="tech-cloud" id="techCloud"></div>
     </section>
