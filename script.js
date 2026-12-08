@@ -73,18 +73,6 @@ const projects = [
     initials: "BG",
     status: "Published",
   },
-  {
-    name: "Food For Life",
-    group: "Job",
-    period: "2026",
-    category: "Education + Wellness",
-    summary:
-      "Website for Food For Life Institute, a Mexican study center focused on integrative nutrition, online courses, community, wellness education, and CONOCER-backed certification paths.",
-    technologies: ["PHP", "JavaScript", "HTML5", "CSS3", "MySQL", "jQuery", "Bootstrap", "Slim Framework", "REST API", "JSON", "AJAX", "Mailjet", "Stripe", "PayPal", "Mercado Pago", "DataTables", "SweetAlert2"],
-    initials: "FF",
-    status: "Published",
-    url: "https://foodforlifeinstitute.com/",
-  },
 ];
 
 const technologyAliases = new Map([
